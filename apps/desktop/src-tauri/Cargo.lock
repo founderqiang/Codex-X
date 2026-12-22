@@ -492,7 +492,7 @@ dependencies = [
 
 [[package]]
 name = "codex-x"
-version = "0.3.36"
+version = "0.3.37"
 dependencies = [
  "base64 0.22.1",
  "chrono",
@@ -503,6 +503,7 @@ dependencies = [
  "percent-encoding",
  "reqwest",
  "rfd",
+ "ring",
  "rusqlite",
  "rustls",
  "semver",

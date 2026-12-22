@@ -1295,7 +1295,9 @@ fn duplicate_provider_on_connection(
                 detected.id = original.id.clone();
                 detected.model_mappings = original.model_mappings.clone();
                 detected.upstream_api = original.upstream_api.clone();
-                if detected.api_key.is_none() {
+                if detected.api_key.is_none()
+                    && !super::live::saved_provider_declares_own_auth(&detected)
+                {
                     detected.api_key = original.api_key.clone();
                 }
             }
@@ -1388,7 +1390,7 @@ pub(crate) fn save_detected_provider_with_rollback_inner(
                 live.model_mappings = saved.model_mappings.clone();
                 live.upstream_api = saved.upstream_api.clone();
             }
-            if live.api_key.is_none() {
+            if live.api_key.is_none() && !super::live::saved_provider_declares_own_auth(&live) {
                 live.api_key = saved
                     .iter()
                     .find(|provider| &provider.id == saved_id)
@@ -1641,6 +1643,56 @@ command = "fixture-server"
             .unwrap()
             .get("env_http_headers")
             .is_none());
+    }
+
+    #[test]
+    fn removing_user_agent_header_preserves_other_static_and_env_headers() {
+        let with_ua = update_provider_headers_inner(
+            HEADER_CONFIG.to_string(),
+            vec![
+                header(
+                    "User-Agent",
+                    "claude-cli/2.1.161 (external, cli)",
+                    ProviderHeaderSource::Static,
+                ),
+                header("X-Title", "Codex-X", ProviderHeaderSource::Static),
+                header("X-Project", "PROJECT_ID", ProviderHeaderSource::Env),
+            ],
+        )
+        .unwrap();
+        let restored = update_provider_headers_inner(
+            with_ua,
+            vec![
+                header("X-Title", "Codex-X", ProviderHeaderSource::Static),
+                header("X-Project", "PROJECT_ID", ProviderHeaderSource::Env),
+            ],
+        )
+        .unwrap();
+        let doc = restored.parse::<DocumentMut>().unwrap();
+        let custom = doc["model_providers"]["custom"].as_table().unwrap();
+        let static_headers = custom["http_headers"].as_table_like().unwrap();
+        assert!(static_headers.get("User-Agent").is_none());
+        assert_eq!(
+            static_headers.get("X-Title").and_then(Item::as_str),
+            Some("Codex-X")
+        );
+        assert_eq!(
+            custom["env_http_headers"]["X-Project"].as_str(),
+            Some("PROJECT_ID")
+        );
+
+        let only_env_remaining = update_provider_headers_inner(
+            restored,
+            vec![header("X-Project", "PROJECT_ID", ProviderHeaderSource::Env)],
+        )
+        .unwrap();
+        let doc = only_env_remaining.parse::<DocumentMut>().unwrap();
+        let custom = doc["model_providers"]["custom"].as_table().unwrap();
+        assert!(custom.get("http_headers").is_none());
+        assert_eq!(
+            custom["env_http_headers"]["X-Project"].as_str(),
+            Some("PROJECT_ID")
+        );
     }
 
     #[test]
