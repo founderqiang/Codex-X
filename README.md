@@ -54,6 +54,15 @@
       <br /><a href="https://dimosky.com/item/24">查看 ChatGPT Plus 官方直充月卡</a>
     </td>
   </tr>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <a href="https://codecat.fun/register?aff=CODEXXGH"><img src="docs/sponsors/codecat.png" width="44" height="44" align="middle" alt="" />&nbsp; <strong>Codecat AI</strong></a>
+    </td>
+    <td valign="middle">
+      感谢 <strong>Codecat AI</strong> 赞助 Codex-X！专为 AI 编程打造的多模型 API 平台，ChatGPT / Codex 低至 0.9 折，支持 Claude、Gemini、DeepSeek、Grok 等主流模型。一键轻松接入 Codex、Claude Code、OpenCode。国内直连，无需 Plus 订阅及外币信用卡。企业级专线，满血不降智，按量计费、失败不扣费、余额不过期。注册领 ¥3，进群再领 ¥3，充值加赠 5%。
+      <br /><a href="https://codecat.fun/register?aff=CODEXXGH">前往 Codecat 免费试用</a>
+    </td>
+  </tr>
 </table>
 
 ## Codex-X 是什么？

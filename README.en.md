@@ -54,6 +54,15 @@
       <br /><a href="https://dimosky.com/item/24">View the ChatGPT Plus monthly top-up</a>
     </td>
   </tr>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <a href="https://codecat.fun/register?aff=CODEXXGH"><img src="docs/sponsors/codecat.png" width="44" height="44" align="middle" alt="" />&nbsp; <strong>Codecat AI</strong></a>
+    </td>
+    <td valign="middle">
+      Thanks to <strong>Codecat AI</strong> for sponsoring Codex-X! Built for AI coding. Save up to 91% on ChatGPT / Codex. Supports Claude, Gemini, DeepSeek, and more. Works with Codex, Claude Code, and OpenCode. No Plus subscription or international credit card required. Pay as you go. No charges for failed requests. ¥3 signup bonus, ¥3 community bonus, and 5% extra on top-ups.
+      <br /><a href="https://codecat.fun/register?aff=CODEXXGH">Try Codecat for Free</a>
+    </td>
+  </tr>
 </table>
 
 ## What is Codex-X?
