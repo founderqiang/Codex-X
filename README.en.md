@@ -53,29 +53,29 @@
   </tr>
   <tr>
     <td width="190" align="center" valign="middle">
-      <a href="https://codecat.fun/register?aff=CODEXXGH"><img src="docs/sponsors/codecat.png" width="44" height="44" align="middle" alt="" />&nbsp; <strong>Codecat AI</strong></a>
+      <a href="https://anwenmao.com/?aff=CODEXXGH"><img src="docs/sponsors/codecat.png" width="44" height="44" align="middle" alt="安稳猫 API" />&nbsp; <strong>安稳猫 API</strong></a>
     </td>
     <td valign="middle">
-      Thanks to <strong>Codecat AI</strong> for sponsoring Codex-X! Built for AI coding. Save up to 91% on ChatGPT / Codex. Supports Claude, Gemini, DeepSeek, and more. Works with Codex, Claude Code, and OpenCode. No Plus subscription or international credit card required. Pay as you go. No charges for failed requests. ¥3 signup bonus, ¥3 community bonus, and 5% extra on top-ups.
-      <br /><a href="https://codecat.fun/register?aff=CODEXXGH">Try Codecat for Free</a>
+      Thanks to <strong>安稳猫 API</strong> for sponsoring Codex-X! Built for steady, reliable AI coding. A multi-model API platform supporting GPT, Claude, Gemini, DeepSeek, and more — works seamlessly with Codex, Claude Code, and OpenCode. Direct connection from China, no Plus subscription or international credit card required. Full-strength models, automatic multi-route switching, high cache hit rate, pay as you go, no charges on failed requests, and balance never expires. ¥3 signup bonus, ¥3 community bonus, and 5% extra on top-ups.
+      <br /><a href="https://anwenmao.com/?aff=CODEXXGH">Try 安稳猫 API &amp; Claim ¥6 Free Credit</a>
     </td>
   </tr>
   <tr>
     <td width="190" align="center" valign="middle">
-      <a href="https://88api.net/sign-up?aff=beDp"><img src="docs/sponsors/88api.png" width="144" height="60" alt="88API Token Aggregator" /><br /><strong>88API Token Aggregator</strong></a>
+      <a href="https://88api.net/sign-up?aff=WLLB"><img src="docs/sponsors/88api.png" width="144" height="60" alt="88API Token Aggregator" /><br /><strong>88API Token Aggregator</strong></a>
     </td>
     <td valign="middle">
       Thanks to <strong>88API Token Aggregator</strong> for sponsoring this project! 88API is a one-stop multi-model API platform operated by a Hong Kong company, mainly serving developers, creators and AI application users. Through a unified interface it connects text, image, audio and video models, covering common workflows such as AI coding, intelligent translation, content creation, voiceover, image generation and video generation. Providers can be freely added and switched in the system, major international payment methods are supported, invoices are available, and enterprise-grade stable service is provided.
-      <br /><a href="https://88api.net/sign-up?aff=beDp">Sign up on 88API</a>
+      <br /><a href="https://88api.net/sign-up?aff=WLLB">Sign up on 88API</a>
     </td>
   </tr>
   <tr>
     <td width="190" align="center" valign="middle">
-      <a href="https://pateway.ai/?ch=xnyxzo"><img src="docs/sponsors/pateway.png" width="144" height="60" alt="PatewayAI" /><br /><strong>PatewayAI</strong></a>
+      <a href="https://pateway.ai/?ch=1j34s7z"><img src="docs/sponsors/pateway.png" width="144" height="60" alt="PatewayAI" /><br /><strong>PatewayAI</strong></a>
     </td>
     <td valign="middle">
       Thanks to <strong>PatewayAI</strong> for sponsoring Codex-X! PatewayAI is an API relay service tailored for seasoned AI developers. It offers full-fledged support for Claude and Codex model families. All models are sourced from high-quality official channels with no diluted or counterfeit outputs. Transparent billing details are available for full traceability. Enjoy rates as low as 95% off official pricing. Sign up via this link to receive trial credits, and stay tuned for periodic promotional campaigns to earn free credits. The platform also delivers enterprise-grade concurrency capacity, a dedicated admin dashboard, formal contracts and invoicing support. Earn up to $150 in mutual referral bonuses.
-      <br /><a href="https://pateway.ai/?ch=xnyxzo">Try PatewayAI for Free</a>
+      <br /><a href="https://pateway.ai/?ch=1j34s7z">Try PatewayAI for Free</a>
     </td>
   </tr>
 </table>
